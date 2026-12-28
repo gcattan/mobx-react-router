@@ -1,0 +1,44 @@
+AGENTS.md
+  s_037ef72bcde1f4::t_bd0b23cc74b268 28
+__test__/syncRouter.spec.js
+  s_037ef72bcde1f4::t_936c897942eb2a 1-7,9-146,151-164,167-170
+  s_037ef72bcde1f4::t_86081f474d0430 8,147-150,165-166
+README.md
+  s_037ef72bcde1f4::t_bd0b23cc74b268 24,50,134-158,286-308
+  s_037ef72bcde1f4::t_df63ecbdd59554 309
+__test__/types-test.tsx
+  s_037ef72bcde1f4::t_936c897942eb2a 2,4,61-71
+  s_037ef72bcde1f4::t_ae7bb96aa2c61e 72
+__test__/dist.mjs
+  s_037ef72bcde1f4::t_936c897942eb2a 6,11,20-25
+types.d.mts
+  s_037ef72bcde1f4::t_936c897942eb2a 3,11
+types.d.ts
+  s_037ef72bcde1f4::t_936c897942eb2a 6,18,29-32
+  s_037ef72bcde1f4::t_43151519a5acea 33
+src/sync.js
+  s_037ef72bcde1f4::t_bd0b23cc74b268 36,56
+  s_037ef72bcde1f4::t_936c897942eb2a 2,34-35,37-55,57-72
+__test__/browser-environment.js
+  s_037ef72bcde1f4::t_936c897942eb2a 1-10
+.github/workflows/npm-test.yml
+  s_037ef72bcde1f4::t_bd0b23cc74b268 24-40
+__test__/router.spec.js
+  s_037ef72bcde1f4::t_86081f474d0430 7,18-22,25,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ec67e05b0a2bb1fc538c194e1754044f19525717",
+  "prompts": {},
+  "sessions": {
+    "s_037ef72bcde1f4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "26e84f67-6d4e-4b2f-a18d-20c90beb620a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Gregoire CATTAN <gregoire.cattan@ibm.com>"
+    }
+  }
+}
