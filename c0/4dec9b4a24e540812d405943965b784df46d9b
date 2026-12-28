@@ -1,0 +1,23 @@
+package-lock.json
+  s_037ef72bcde1f4::t_ab06d9a23465ff 3,9
+package.json
+  s_037ef72bcde1f4::t_65e12fe7addf2c 3,21
+types.d.ts
+  s_037ef72bcde1f4::t_db0c0aa23ff1a5 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c04dec9b4a24e540812d405943965b784df46d9b",
+  "prompts": {},
+  "sessions": {
+    "s_037ef72bcde1f4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "26e84f67-6d4e-4b2f-a18d-20c90beb620a",
+        "model": "unknown"
+      },
+      "human_author": "Gregoire CATTAN <gregoire.cattan@ibm.com>"
+    }
+  }
+}
