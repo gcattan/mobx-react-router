@@ -1,0 +1,19 @@
+__test__/types.spec.js
+  s_037ef72bcde1f4::t_ecab0dcece1f49 2,4,8-17,19-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "57deb1d4960ce9c6ed5bb38c4a8f32ae0997a431",
+  "prompts": {},
+  "sessions": {
+    "s_037ef72bcde1f4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "26e84f67-6d4e-4b2f-a18d-20c90beb620a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Gregoire CATTAN <gregoire.cattan@ibm.com>"
+    }
+  }
+}
