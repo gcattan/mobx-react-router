@@ -1,0 +1,32 @@
+types.d.ts
+  s_037ef72bcde1f4::t_8374a04c3e0d4a 4,12
+src/hooks.js
+  s_037ef72bcde1f4::t_8374a04c3e0d4a 1,16-20,22
+__test__/hooks.spec.js
+  s_037ef72bcde1f4::t_8374a04c3e0d4a 4-5,65-96
+  s_037ef72bcde1f4::t_87e12199b630dc 97
+src/sync.js
+  s_037ef72bcde1f4::t_8374a04c3e0d4a 17
+__test__/types-test.tsx
+  s_037ef72bcde1f4::t_8374a04c3e0d4a 24
+src/store.js
+  s_037ef72bcde1f4::t_342a2f9c559978 9-11
+__test__/sync.spec.js
+  s_037ef72bcde1f4::t_8374a04c3e0d4a 2,73-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "865b12faa54300683c85a6f9e149c610ced2da82",
+  "prompts": {},
+  "sessions": {
+    "s_037ef72bcde1f4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "26e84f67-6d4e-4b2f-a18d-20c90beb620a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Gregoire CATTAN <gregoire.cattan@ibm.com>"
+    }
+  }
+}
