@@ -1,0 +1,28 @@
+.github/dependabot.yml
+  s_037ef72bcde1f4::t_2d2a56ef6f904b 18-21
+  s_037ef72bcde1f4::t_cc501cff65f4ff 8-17
+.github/workflows/npm-publish.yml
+  s_037ef72bcde1f4::t_1577267dc3575d 18-19,29-30
+.github/workflows/npm-test.yml
+  s_037ef72bcde1f4::t_7a2a484f9ee7b5 16-17
+eslint.config.js
+  s_037ef72bcde1f4::t_4313a5e27bff21 2
+package-lock.json
+  s_037ef72bcde1f4::t_680b23ae674163 11321,22962
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "101906773f2a60db26dde80e5f4936c3372ee9d9",
+  "prompts": {},
+  "sessions": {
+    "s_037ef72bcde1f4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "26e84f67-6d4e-4b2f-a18d-20c90beb620a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Gregoire CATTAN <gregoire.cattan@ibm.com>"
+    }
+  }
+}
