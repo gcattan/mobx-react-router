@@ -1,5 +1,6 @@
-# This workflow will run tests using node and then publish a package to GitHub Packages when a release is created
-# For more information see: https://docs.github.com/en/actions/publishing-packages/publishing-nodejs-packages
+# This workflow runs the tests, then publishes the package to npm when a GitHub release is created.
+# It doesn't need a token: npm trusts this repository and this file name, see https://docs.npmjs.com/trusted-publishers
+# Renaming this file also requires updating the trusted publisher in the package settings on npmjs.com
 
 name: Node.js Package
 
@@ -8,7 +9,6 @@ on:
     types: [created]
 
 permissions:
-  id-token: write
   contents: read
 
 jobs:
@@ -25,14 +25,16 @@ jobs:
   publish-npm:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # lets npm check that the package comes from this workflow
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version: 24 # trusted publishing needs npm 11.5.1 or later
           registry-url: https://registry.npmjs.org/
-      - run: npm ci
+          package-manager-cache: false
+      # Install scripts of dependencies could use the permission above. npm publish builds the package itself
+      - run: npm ci --ignore-scripts
       - run: npm publish
-        env:
-          NODE_AUTH_TOKEN: ${{secrets.NPM_ACCESS_TOKEN_IBM_PACKAGE}}
-  
